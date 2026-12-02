@@ -1,1 +1,40 @@
-Welcome to the VTT-demo wiki!
+# Spieltisch – Wiki
+
+Kostenloser, selbst betreibbarer virtueller Spieltisch für Pen-&-Paper-Runden (D&D 5e, Call of Cthulhu,
+Delta Green, Shadowdark, Mörk Borg oder frei). Spieler brauchen kein Konto, nur einen Einladungslink.
+
+## Spielen
+
+| Seite                                          | Inhalt                                                                       |
+| ---------------------------------------------- | ---------------------------------------------------------------------------- |
+| [Spielleitung](Spielleitung)                | Abenteuer, Szenen, Figuren, Nebel, Lineal, Zeichnen, Ping, Handouts, Spieler |
+| [Spieler](Spieler)                          | Beitreten, Karte bedienen, eigener Charakter                                 |
+| [Charakterbögen](Charakterboegen)           | Vorlagen, Zusatzfelder, Würfel-Knöpfe                                        |
+| [Würfeln](Wuerfeln)                         | Syntax, Vorteil/Nachteil, Schnellwürfe, 3D-Würfel                            |
+| [Kampf](Kampf)                              | Initiative-Leiste, Effekte, Runden                                           |
+| [Zufallstabellen](Zufallstabellen)          | Tabellen anlegen und würfeln                                                 |
+| [Musik und Geräusche](Musik-und-Geraeusche) | Playlists, Ambiente, Lautstärke                                              |
+| [Bibliothek](Bibliothek)                    | Bilder und Töne über Abenteuer hinweg                                        |
+| [Tablet und Sprache](Tablet-und-Sprache)    | Touch-Bedienung, Deutsch/Englisch                                            |
+| [Export und Import](Export-und-Import)      | Abenteuer als ZIP sichern und teilen                                         |
+
+## Betreiben
+
+| Seite                                               | Inhalt                                                                |
+| --------------------------------------------------- | --------------------------------------------------------------------- |
+| [Installation](Installation)                     | Lokal, Windows, Docker                                                |
+| [Hosting](Hosting)                               | Server, Caddy, nginx, Cloudflare                                      |
+| [Sicherheit und Backups](Sicherheit-und-Backups) | Absicherung, tägliche Sicherung, Wiederherstellen, Umgebungsvariablen |
+| [Fehlersuche](Fehlersuche)                       | Häufige Probleme                                                      |
+
+## Entwickeln
+
+| Seite                           | Inhalt                                     |
+| ------------------------------- | ------------------------------------------ |
+| [Architektur](Architektur)   | Aufbau, Datenfluss, Persistenz             |
+| [Protokoll](Protokoll)       | WebSocket-Nachrichten                      |
+| [Sichtbarkeit](Sichtbarkeit) | Geheimnisse der Spielleitung, Filterregeln |
+| [Entwicklung](Entwicklung)   | Befehle, Tests, CI, Konventionen           |
+
+Gliederung der Wiki-Seiten: Markdown unter `docs/wiki/`. Stand: siehe `git log`; neue Funktionen
+werden hier ergänzt, sobald sie auf `main` sind.
