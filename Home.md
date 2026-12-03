@@ -28,7 +28,9 @@ Delta Green, Shadowdark, Mörk Borg oder frei). Spieler brauchen kein Konto, nur
 | [Installation](Installation)                     | Lokal, Windows, Docker                                                |
 | [Hosting](Hosting)                               | Server, Caddy, nginx, Cloudflare                                      |
 | [Sicherheit und Backups](Sicherheit-und-Backups) | Absicherung, tägliche Sicherung, Wiederherstellen, Umgebungsvariablen |
-| [Fehlersuche](Fehlersuche)                       | Häufige Probleme                                                      |
+
+Lizenz: MIT (`LICENSE`), Kompendium-Inhalte aus dem SRD 5.1 unter CC BY 4.0, Drittpakete in `NOTICE`.
+| [Fehlersuche](Fehlersuche) | Häufige Probleme |
 
 ## Entwickeln
 
