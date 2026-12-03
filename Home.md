@@ -1,5 +1,7 @@
 # Spieltisch – Wiki
 
+![Spieltisch aus Sicht der Spielleitung: Karte mit Figuren, rechts Protokoll und Würfel](https://raw.githubusercontent.com/wiki/Rn11/VTT-demo/bilder/tisch-sl.webp)
+
 Kostenloser, selbst betreibbarer virtueller Spieltisch für Pen-&-Paper-Runden (D&D 5e, Call of Cthulhu,
 Delta Green, Shadowdark, Mörk Borg oder frei). Spieler brauchen kein Konto, nur einen Einladungslink.
 

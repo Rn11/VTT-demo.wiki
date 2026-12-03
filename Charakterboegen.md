@@ -6,6 +6,8 @@ Siehe auch: [Spielleitung](Spielleitung) · [Spieler](Spieler)
 
 ## Charakter anlegen
 
+![Charakterbogen D&D 5e](https://raw.githubusercontent.com/wiki/Rn11/VTT-demo/bilder/bogen.webp)
+
 1. Reiter **Charaktere** öffnen.
 2. **+ Neuer Charakter** klicken.
 3. **Name** eintragen und eine **Bogen-Vorlage** wählen.
