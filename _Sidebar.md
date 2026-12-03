@@ -3,6 +3,7 @@
 **Spielen**
 
 - [Spielleitung](Spielleitung)
+- [Karten-Baukasten](Karten-Baukasten)
 - [Spieler](Spieler)
 - [Charakterbögen](Charakterboegen)
 - [Würfeln](Wuerfeln)
