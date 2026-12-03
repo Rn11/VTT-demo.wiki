@@ -9,6 +9,7 @@
 - [Würfeln](Wuerfeln)
 - [Kampf](Kampf)
 - [Zufallstabellen](Zufallstabellen)
+- [Kompendium](Kompendium)
 - [Musik und Geräusche](Musik-und-Geraeusche)
 - [Bibliothek](Bibliothek)
 - [Tablet und Sprache](Tablet-und-Sprache)
