@@ -180,8 +180,16 @@ Unter jedem Gegenstand im Inventar wählt man die **Fertigkeit**, mit der er ang
 
 - **Grunddaten**: Abstammung, Klasse, Stufe, Erfahrungspunkte, Titel, Gesinnung, Hintergrund, Gottheit
 - **Attribute** 🎲: Stärke, Geschicklichkeit, Konstitution, Intelligenz, Weisheit, Charisma (`W20` + Modifikator)
-- **Kampf**: Rüstungsklasse, TP maximal, TP aktuell, Glücksmarke (Ankreuzfeld, vergibt die SL, siehe [Kampf](Kampf#inspiration-und-glücksmarke))
+- **Kampf**: Rüstungsklasse, TP maximal, TP aktuell, Glücksmarke (Ankreuzfeld, vergibt die SL, siehe [Kampf](Kampf#inspiration-und-glücksmarke)), Bonus auf Zauberproben, Sterbeuhr (füllt der Server, siehe [Kampf](Kampf#sterbeuhr-shadowdark))
 - **Ausrüstung**: Ausrüstung (Plätze), Gold, Talente, Zauber
+
+**Zauberprobe:** Zauber mit Stufe zeigen im Bogen 🔮 Probe und Schwierigkeit, der Knopf würfelt auf dem Server `W20` + Attribut + Bonus gegen **SG 10 + Zauberstufe** (Magier Intelligenz, Priester Weisheit, sonst das bessere von beiden). Vorteil und Nachteil wie bei jedem Wurf.
+
+- **Gelungen:** Der Wirkungswurf (Schaden, Heilung) folgt von selbst. **Natürliche 20** gelingt immer und verdoppelt die Würfel. Licht, Arkane Haut und Konzentration trägt der Server gleich ein.
+- **Misslungen:** Der Zauber ist **weg bis zur langen Rast** (🌙). Der Bogen zeigt es statt des Knopfs.
+- **Natürliche 1:** Bei Magiern (und allen außer Priestern) kommt ein **Missgeschick** aus einer eigenen Tabelle (W8, Stufe 1–2 harmloser, ab Stufe 3 heftiger) ins Protokoll; was es am Tisch bedeutet, setzt die SL um. Priester müssen stattdessen **Buße** leisten: Der Zauber kommt nicht durch Rast zurück, sondern über **Freigeben** im Bogen.
+- **Glücksmarke:** lässt sich auf die misslungene Probe einsetzen; gelingt der neue Wurf, ist der Zauber wieder da und wirkt.
+- **Konzentration:** Schaden verlangt eine neue Zauberprobe, sonst endet der Zauber.
 
 ### Mörk Borg
 
@@ -309,13 +317,17 @@ Das erste Anlegen setzt den Haken **RK aus Ausrüstung** (Abschnitt Kampf). Dann
 
 ### Magische Gegenstände (D&D 5e)
 
-Gegenstände aus dem [Kompendium](Kompendium) bringen ihre Magie mit; eigene Einträge auch, wenn der Text so formuliert ist wie im SRD: „(Einstimmung)“ in der Kurzinfo, „+1 auf Angriffs- und Schadenswürfe“, „+1 auf RK und Rettungswürfe“, „+2 auf RK ohne Rüstung und Schild“, „Stärke wird 21“. Im Bogen klappt **✨** unter dem Gegenstand die Magie auf (Einstimmung nötig, Angriff/Schaden +, RK +, Rettungswürfe +, Attribut wird …) und lässt sie von Hand setzen.
+Gegenstände aus dem [Kompendium](Kompendium) bringen ihre Magie mit; eigene Einträge auch, wenn der Text so formuliert ist wie im SRD: „(Einstimmung)“ in der Kurzinfo, „+1 auf Angriffs- und Schadenswürfe“, „+1 auf RK und Rettungswürfe“, „+2 auf RK ohne Rüstung und Schild“, „+1 auf Zauberangriffe“, „+2 auf Zauber-SG“, „Stärke wird 21“, „Stärke steigt um 2“. Im Bogen klappt **✨** unter dem Gegenstand die Magie auf (Einstimmung nötig, Angriff/Schaden +, RK +, Rettungswürfe +, Zauberangriff +, Zauber-SG +, Attribut wird …, Attribut steigt um …, Ladungen) und lässt sie von Hand setzen.
 
 - **Einstimmung:** Knopf **✨** neben dem Gegenstand (blass = nicht eingestimmt). Höchstens **3** zugleich, der Server lehnt mehr ab; über dem Inventar steht „Eingestimmt 2/3“. Gegenstände mit Einstimmung wirken erst eingestimmt, solche ohne sofort (Anzahl > 0). Die kurze Rast zum Einstimmen bleibt Erzählung.
 - **+X-Waffen:** Bonus auf Angriff und Schaden. Reicht auch als Name: „Langschwert +1“ mit Waffenart.
 - **Magische Rüstung und Schilde:** über den Namen („Plattenpanzer +1“, „Schild +2“), siehe oben.
 - **Schutzring, Schutzumhang, Armschienen der Verteidigung:** RK in der Aufschlüsselung („✨ Ring des Schutzes +1“), Armschienen nur ohne Rüstung und Schild; Rettungswürfe +1 bei allen sechs.
 - **Attribut-Gegenstände** (Gürtel der Riesenstärke, Handschuhe der Ogerkraft, Stirnband der Intelligenz, Amulett der Gesundheit): setzen den Wert, wenn er höher ist. Der eingetragene Wert bleibt stehen; Modifikator, Rettungswürfe, Fertigkeiten, Waffen und Zauber-SG rechnen mit dem magischen Wert. Ein violettes **✨** neben dem Feld zeigt den wirksamen Bonus, der Tooltip die Quelle. Trefferpunkte durch höhere KO trägt man selbst nach.
+- **Attribut steigern** (Ionensteine, Zwergengürtel): erhöht den Wert, höchstens bis 20.
+- **Zauberangriff und Zauber-SG** (Zauberstab des Kriegsmagiers, Robe des Erzmagiers): zählen bei allen Zaubern des Bogens mit, auch wenn der SG von Hand eingetragen ist.
+- **Ladungen:** stehen neben der Anzahl (übrig / höchstens). **−** setzt den Gegenstand ein und zieht die Kosten ab (Stab des Feuers: 3 je Feuerball), **↺** füllt auf, 🌅 heißt: lädt bei Morgendämmerung der [Spielzeit](Spielleitung) von selbst. Würfeln und **Wirken** verbrauchen Ladungen ebenso.
+- **Rettungswurf mit eigenem SG** (Zauberstab der Feuerbälle: SG 15): Zeile mit **Wirken** wie bei Zaubern. Leeres SG-Feld = Zauber-SG des Trägers.
 
 ## Zusatzfelder
 

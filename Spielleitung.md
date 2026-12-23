@@ -160,6 +160,7 @@ Loch, Galerie oder Schacht: auf dem oberen Stockwerk eine [Region](#regionen) ze
 - Liegen Öffnungen übereinander, geht es weiter hinab, die Höhen zählen zusammen.
 - Ist die Öffnung für Spieler verborgen, gilt sie als geschlossen: niemand fällt. Nach dem Öffnen fällt, wer sich das nächste Mal darin bewegt.
 - Eine Falle am Grund (Speergrube) löst beim Aufprall aus.
+- **Verborgene Fallgrube** (Haken unter **Figuren stürzen hinein**): Der Boden bricht unter der ersten Figur ein, auch wenn sie nur darüber hinwegzieht. Der Server würfelt sofort die Rettung am Rand: Geschafft, bleibt sie davor stehen, sonst stürzt sie. Ohne Stockwerk darunter liegt sie danach auf dem Grund der Grube. Danach ist die Grube offen und sichtbar; wieder verbergen spannt sie neu. Fliegende und versteckte Figuren lösen sie nicht aus. Spieler finden sie mit **Suchen**, wenn ein SG eingetragen ist.
 - Für Galerien und Fenster im Boden den Schalter ausschalten.
 
 ## Figuren (Tokens)
@@ -475,7 +476,7 @@ Regionen sind Bereiche auf der Karte mit Wirkung.
 Wirkungen:
 
 - **Schwieriges Gelände:** Bewegung darin kostet im Kampf doppelt (jedes betretene Feld zählt zweimal).
-- **Falle:** Betritt eine Figur den Bereich (auch im Vorbeigehen), kommt ein Rettungswurf mit SG und Schaden ins Protokoll, wie bei einem Zauber. NSC würfeln sofort, Spieler selbst. **Zustand bei Misserfolg** setzt z. B. vergiftet oder festgesetzt, im Kampf mit Dauer in Runden und auf Wunsch neuer Rettung am Zugende; außerhalb des Kampfs bleibt der Zustand, bis du ihn entfernst. **Auslösen:** einmalig (danach entschärft), bei jedem Betreten, oder wiederkehrend: dann trifft sie im Kampf auch jeden, der zu Beginn seines Zugs darin steht (höchstens einmal je Zug, z. B. Giftgas, Flammen). **Schaden automatisch abziehen:** Der Server zieht den Schaden nach dem Rettungswurf selbst ab (im Protokoll zurücknehmbar). Ausgelöste Fallen werden für alle sichtbar. Neue Fallen sind verborgen.
+- **Falle:** Betritt eine Figur den Bereich (auch im Vorbeigehen), kommt ein Rettungswurf mit SG und Schaden ins Protokoll, wie bei einem Zauber. NSC würfeln sofort, Spieler selbst. **Zustand bei Misserfolg** setzt z. B. vergiftet oder festgesetzt, im Kampf mit Dauer in Runden und auf Wunsch neuer Rettung am Zugende; außerhalb des Kampfs bleibt der Zustand, bis du ihn entfernst. **Auslösen:** einmalig (danach entschärft), bei jedem Betreten, oder wiederkehrend: dann trifft sie im Kampf auch jeden, der zu Beginn seines Zugs darin steht (höchstens einmal je Zug, z. B. Giftgas, Flammen). **Schaden automatisch abziehen:** Der Server zieht den Schaden nach dem Rettungswurf selbst ab (im Protokoll zurücknehmbar). Ausgelöste Fallen werden für alle sichtbar. Neue Fallen sind verborgen. **Finden durch Suchen: SG** und **Entschärfen: SG** lassen Spieler die Falle entdecken und mit einer Figur daneben unschädlich machen; ein misslungenes Entschärfen löst sie aus. Leer = geht nur durch dich.
 - **Teleport/Treppe/Übergang:** Endet eine Bewegung darin, springt die Figur in die Mitte der Ziel-Region oder auf das nächste freie Feld daneben. Das Ziel liegt auf derselben Karte, einem anderen [Stockwerk](#stockwerke) oder in einer anderen Szene (Stadttor → Wald). Der Spieler folgt seiner Figur, die übrigen bleiben, wo sie sind. Mit **Nimmt die ganze Gruppe mit** gehen alle Spielerfiguren dieser Szene mit, sobald eine von ihnen den Bereich betritt; verborgene und gesperrte bleiben zurück, im Kampf geht jede für sich. Für den Rückweg die Ziel-Region ebenso verknüpfen.
 - **Öffnung im Boden:** zeigt das Stockwerk darunter, auf Wunsch stürzen Figuren hinein, siehe [Blick hinab](#blick-hinab).
 - **Ton-Zone:** Spielt eine Audio-Datei in Schleife bei jedem, dessen Figur darin steht (du hörst sie mit einer ausgewählten Figur).
@@ -509,6 +510,8 @@ Truhen, Säcke und Besiegte mit Münzen und Gegenständen, aus denen die Spieler
    **Szene** auf **Als Beute ablegen** klicken; Münzen und Gegenstände kommen aus dem Bogen (Bogen und Figur bleiben).
 2. Name, Symbol, Münzen und Gegenstände eintragen, **Speichern**.
 3. **Für Spieler** bestimmt, was sie sehen: **verborgen** (nichts), **verschlossen** (nur den Behälter), **freigegeben** (Inhalt, sie dürfen nehmen).
+4. Auf Wunsch **Schloss knacken: SG** und **Aufbrechen: SG** eintragen: Dann öffnen Spieler Verschlossenes selbst, mit einer
+   Figur daneben. Den SG sehen sie nicht. Im Kampf kostet jeder Versuch die Aktion.
 
 Werte aus dem Bogen (Waffe, Rüstung, Magie, Zauber) bleiben an der Beute und landen beim Finder.
 
@@ -550,14 +553,27 @@ Uhr anklicken, dann **📅 Kalender**. Statt Tage zu zählen, zeigt die Spielzei
 - Einträge hängen am Spieltag. Änderst du Monate oder Startdatum, bleiben sie dort und bekommen ein neues Datum.
 - Export, Import und Kopie nehmen Kalender und Einträge mit.
 
+### Erkundungsrunden
+
+Zugfolge ohne Kampf, z. B. im Verlies: Jede Figur kommt einmal dran, danach rückt die [Uhr](#spielzeit) vor (Fackeln und Zauber laufen mit). Du findest sie im Reiter **Kampf**.
+
+1. **Beginnen:** Es machen die auf der Karte ausgewählten Figuren mit, sonst alle sichtbaren Figuren der Spieler. Über der Karte erscheint die Leiste mit der Zugfolge.
+2. **Nächster Zug** gibt weiter. Spieler beenden ihren eigenen Zug selbst. Waren alle dran, beginnt die nächste Runde.
+3. **Zugfolge auswürfeln** sortiert nach Initiative, mit ▲ ▼ ✕ änderst du sie von Hand. **Figuren dazunehmen** ergänzt Ausgewählte.
+4. **Zug zurück** geht auch über den letzten Rundenwechsel und stellt dann die Uhr zurück. Nach einem Neustart des Servers endet das am Rundenanfang.
+
+**Dauer und Begegnungen dieser Szene:** Minuten je Runde (Vorgabe 10), dazu eine [Zufallstabelle](Zufallstabellen), die Chance je Probe (17 % entspricht 1 auf W6) und wie oft geprüft wird. Der Server würfelt am Rundenende. Bei einer Begegnung siehst du das Ergebnis zum Übernehmen. Spieler erfahren von Tabelle und Probe nichts. Steht die Gruppe auf mehreren Szenen, gilt die längste Dauer, geprüft wird je Szene bis zur ersten Begegnung.
+
+**In den Kampf** trägt alle Figuren der Runde als Teilnehmer ein, Gegner ergänzt du wie gewohnt. Während des Kampfes ruht die Erkundung und läuft danach an derselben Stelle weiter. Hältst du das Spiel an, können Spieler ihren Zug nicht beenden.
+
 ### Reisen auf der Überlandkarte
 
 Für Landkarten mit Hex- oder Quadratraster. Das Kartenwerkzeug **Reisen** (nur für dich) zeigt Gelände und Weg.
 
 1. **Maßstab:** Misst die Szene noch in Metern, stellt ein Knopf sie auf 10 km je Feld. Andere Werte setzt du im Reiter **Szene**.
 2. **Gelände malen:** Gelände wählen, dann Felder anklicken oder überstreichen. Alles Unbemalte hat das **übliche Gelände**.
-3. **Ziel wählen:** Feld anklicken. Du siehst Strecke und Dauer. Es reisen die ausgewählten Figuren, sonst alle sichtbaren Figuren der Spieler.
-4. **Losziehen:** Die Figuren ziehen geradeaus ins Zielfeld, die [Uhr](#spielzeit) geht vor. Mit Nebel deckt die Reise die Felder am Weg auf, so weit wie unter **Sicht in Feldern** eingestellt.
+3. **Ziel wählen:** Feld anklicken. Jeder weitere Klick führt den Weg zum nächsten Ziel fort, **Letztes Ziel entfernen** nimmt einen Schritt zurück. Du siehst Strecke und Dauer. Es reisen die ausgewählten Figuren, sonst alle sichtbaren Figuren der Spieler.
+4. **Losziehen:** Die Figuren ziehen über alle Zwischenziele ins letzte Feld, die [Uhr](#spielzeit) geht vor. Mit Nebel deckt die Reise die Felder am Weg auf, so weit wie unter **Sicht in Feldern** eingestellt.
 
 | Tempo   | Straße, Ebene, Wasser | Wald, Hügel, Gebirge, Sumpf, Wüste |
 | ------- | --------------------- | ---------------------------------- |
@@ -567,7 +583,16 @@ Für Landkarten mit Hex- oder Quadratraster. Das Kartenwerkzeug **Reisen** (nur 
 
 **Begegnungen:** Wähle je Gelände eine [Zufallstabelle](Zufallstabellen). Für jedes betretene Feld wird mit der eingestellten Chance gewürfelt. Kommt etwas dazwischen, hält die Gruppe in diesem Feld an und du siehst das Ergebnis zum Übernehmen. Spieler erfahren vom Gelände, von den Tabellen und vom Wurf nichts.
 
-Rasten zählt die Reise nicht mit. Während eines Kampfes wird nicht gereist. **Rückgängig** holt Figuren, Nebel und Uhr zurück, dazu alles, was unterwegs ablief: Zauber, Fackeln, Beschwörungen, Gestalten und aufgeladene Gegenstände. Hat der Wirker seither neu gezaubert, bleiben die Zauber, wie sie jetzt sind. Protokolleinträge bleiben stehen.
+**Tagesmarsch** (Vorgabe: nicht zählen):
+
+- **Nachtlager:** Nach 8 Stunden Weg lagert die Gruppe 16 Stunden bis zum Aufbruch am nächsten Tag. Mehrere Reisen am selben Tag zählen zusammen, nach 8 Stunden Pause beginnt der Marsch neu. Die Bögen frischt das Lager nicht auf: Dafür gibst du der Gruppe selbst eine lange Rast.
+- **Gewaltmarsch:** Die Gruppe zieht durch, höchstens 24 Stunden am Stück. Für jede volle Stunde über 8 würfelt der Server bei D&D 5e eine KO-Rettung gegen SG 10 + Stunden über 8, Misserfolg bringt eine Stufe Erschöpfung. Wer reitet oder mitfährt, würfelt nicht. In anderen Systemen erinnert dich das Protokoll daran.
+
+**Vorräte verbrauchen:** Jeder Charakter der Spieler isst je Reisetag eine Ration aus seinem Bogen, auch an angebrochenen Tagen. Es zählen Gegenstände, deren Name mit „Rationen“, „Proviant“ oder „Verpflegung“ beginnt, „(3 Tage)“ im Namen reicht drei Tage. Schon vor dem Losziehen siehst du, wem etwas fehlt. Folgen des Hungers legst du fest, das Gruppeninventar zählt nicht mit.
+
+**Verirren:** Mit einem SG über 0 würfelt je 8 Stunden Weg verdeckt, wer sich am besten auskennt (D&D 5e Überlebenskunst, Shadowdark Weisheit, Mörk Borg Präsenz, Call of Cthulhu und Delta Green Orientierung). Der SG gilt für schwieriges Gelände, in Ebene und auf Wasser ist er um 5 niedriger, auf Straßen verirrt sich niemand. Bei Misserfolg endet die Reise in einem falschen Nachbarfeld. Nur du erfährst davon aus dem Protokoll.
+
+Während eines Kampfes wird nicht gereist. **Rückgängig** holt Figuren, Nebel, Uhr, Rationen und Erschöpfung zurück, dazu alles, was unterwegs ablief: Zauber, Fackeln, Beschwörungen, Gestalten und aufgeladene Gegenstände. Hat der Wirker seither neu gezaubert, bleiben die Zauber, wie sie jetzt sind. Protokolleinträge bleiben stehen.
 
 ## Uhren und Kartenstapel
 
@@ -676,20 +701,25 @@ kein Versteck. HTML, Internet-Links und Bilder im Text bleiben normaler Text. Ei
 
 ### Verweise und Würfel im Text
 
-| Eingabe             | Ergebnis                                                                                    |
-| ------------------- | ------------------------------------------------------------------------------------------- |
-| `[[Krypta]]`        | springt zu Szene, Bogen, Handout, Notiz, Tagebuch, Tabelle oder Kompendium-Eintrag „Krypta“ |
-| `[[Krypta\|Gruft]]` | dasselbe, angezeigt wird „Gruft“                                                            |
-| `[[2W6+3]]`         | Würfelknopf                                                                                 |
-| `[[2W6+3\|Feuer]]`  | Würfelknopf mit Beschriftung                                                                |
+| Eingabe             | Ergebnis                                                                                                                      |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| `[[Krypta]]`        | springt zu Szene, Bogen, Handout, Notiz, Tagebuch, Tabelle, Aufgabe, Kartennotiz, Kompendium-Eintrag oder Regelhilfe „Krypta“ |
+| `[[Krypta\|Gruft]]` | dasselbe, angezeigt wird „Gruft“                                                                                              |
+| `[[2W6+3]]`         | Würfelknopf                                                                                                                   |
+| `[[2W6+3\|Feuer]]`  | Würfelknopf mit Beschriftung                                                                                                  |
 
 Nach `[[` und den ersten Buchstaben erscheinen Vorschläge. Tragen mehrere Einträge denselben Namen, gilt der erste in der
-Reihenfolge der Tabelle. Rot unterstrichen heißt: kein Eintrag mit diesem Namen. Nach dem Umbenennen eines Ziels den Verweis
-anpassen.
+Reihenfolge der Tabelle. Rot unterstrichen heißt: kein Eintrag mit diesem Namen. Beides geht auch im **Chat**.
+
+**Umbenennen** zieht Verweise in Handouts, Notizen, Kartennotizen, Kalender, Aufgaben und Tagebuch nach. Sehen nicht alle
+Spieler das Ziel, bleibt in ihren Texten der alte Name als Beschriftung stehen, und im Tagebuch ändert sich nichts. Heißt noch
+etwas anderes wie der alte oder der neue Name, bleibt der Verweis, wie er ist. Geschriebenes im Chat ändert sich nie.
+Benennt ein Spieler seinen Charakter um, folgt nur das Tagebuch, deine Texte bleiben.
 
 - **Spieler** bekommen einen Verweis nur, wenn sie das Ziel sehen dürfen. Sonst steht dort bloß der angezeigte Text. Ist der
   Name selbst geheim, schreibe deshalb `[[Name|harmloser Text]]`: Der Name verlässt den Server dann nicht. Szenen, Tabellen,
-  Notizen, Monster und NSC sind für Spieler nie verlinkt.
+  Notizen, Monster und NSC sind für Spieler nie verlinkt, Kartennotizen nur aufgedeckt und auf ihrer Szene, Aufgaben nach der
+  Freigabe.
 - **Ausnahme Tagebuch:** Dort schreiben und lesen alle denselben Text, auch den Namen vor dem `|`.
 - Würfe aus Notizen und aus noch nicht für alle freigegebenen Texten sind bei dir **verdeckt**.
 

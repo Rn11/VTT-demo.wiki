@@ -96,9 +96,13 @@ Dunkel verdeckte Bereiche der Karte sind noch nicht aufgedeckt. Die SL deckt sie
 
 In dunklen Szenen leuchten nur Figuren mit Licht (z. B. eine Fackel). Hast du eine eigene Figur, siehst du nur, was sie sieht. Hat sie Dunkelsicht, Blindsicht oder Wahre Sicht, siehst du in ihrem Umkreis auch ohne Licht; mit Erschütterungssinn spürst du dort zumindest die Figuren. Unsichtbare Gegner zeigt die Karte nur, wenn deine Figur sie mit einem solchen Sinn wahrnimmt. Magische Dunkelheit erscheint als schwarzer Kreis; was darin steht, siehst du nur mit Blindsicht, Erschütterungssinn oder Wahrer Sicht. Wirkst du selbst „Dunkelheit“, setzt du sie unter **Zeichnen → Magische Dunkelheit** mit einem Klick; sie endet mit deiner Konzentration. Wände und geschlossene Türen versperren die Sicht. Durch Fenster siehst du, hindurch kommst du nur, wenn sie offen sind. Türen öffnest und schließt du mit einem Klick auf den runden Griff, wenn deine Figur daneben steht.
 
-Ist eine Tür verschlossen, erfährst du es beim ersten Klick. Lässt die SL einen Versuch zu, erscheinen beim nächsten Klick Knöpfe: **Schloss knacken** oder **Aufbrechen**, an festen Fenstern **Einschlagen** (▲ mit Vorteil, ▼ mit Nachteil). Ein Erfolg öffnet; Aufgebrochenes lässt sich nicht mehr schließen. **Suchen** (eigene Figur anklicken) findet Geheimtüren im Umkreis von 3 Feldern. „Nichts gefunden“ heißt nicht, dass dort nichts ist. Im Kampf kostet jeder Versuch die Aktion.
+Ist eine Tür verschlossen, erfährst du es beim ersten Klick. Lässt die SL einen Versuch zu, erscheinen beim nächsten Klick Knöpfe: **Schloss knacken** oder **Aufbrechen**, an festen Fenstern **Einschlagen** (▲ mit Vorteil, ▼ mit Nachteil). Ein Erfolg öffnet; Aufgebrochenes lässt sich nicht mehr schließen. **Suchen** (eigene Figur anklicken) findet Geheimtüren, Fallen und Fallgruben im Umkreis von 3 Feldern. Stehst du neben einer gefundenen Falle, erscheint an deiner Figur oft **Entschärfen**; misslingt es, löst sie aus. „Nichts gefunden“ heißt nicht, dass dort nichts ist. Im Kampf kostet jeder Versuch die Aktion.
 
 Fackeln, Kerzen und Laternen brennen ab: Eigene Figur anklicken, bei **Anzünden** die Quelle wählen. Verbraucht wird eine Fackel oder Kerze aus deinem Bogen, bei der Laterne eine Flasche Öl. Die Restzeit steht über der Figur; **Löschen** hebt sie auf, wieder anzünden kostet dann nichts. Kurz vor Ende meldet es der Chat.
+
+### Erkundungsrunden
+
+Lässt die SL außerhalb des Kampfes reihum handeln, zeigt eine Leiste über der Karte, wer dran ist. Bist du es, bekommst du einen Hinweis; **Zug beenden** gibt an die nächste Figur weiter. Waren alle dran, vergeht Spielzeit.
 
 ### Spielzeit, Uhren und Kartenstapel
 
@@ -123,7 +127,7 @@ Reiter **Gruppe**: alle Spielercharaktere auf einen Blick (TP-Balken, RK, passiv
 - **Gruppeninventar:** Gegenstand mit Anzahl und Notiz **Hinzufügen**; **1 nehmen** legt ein Stück in den Bogen des gewählten eigenen Charakters.
 - **Weitergeben:** 🎁 am Gegenstand im eigenen Bogen, dann **Gruppe** oder einen Charakter und die Anzahl wählen. An die Gruppe und eigene Charaktere geht es sofort, an andere als Angebot: Der Gegenstand bleibt bei dir, bis der andere im Reiter **Gruppe** **Annehmen** wählt; bis dahin kannst du **Zurückziehen**. Waffen-, Rüstungs-, Magie- und Zauberwerte samt Ladungen wandern mit. Angelegt oder eingestimmt ist der Gegenstand beim neuen Besitzer nicht.
 - **Händler:** Hat die SL einen Laden geöffnet, steht er im Reiter **Gruppe**: **Betreten**, unter **Für** den eigenen Charakter oder **Gruppe** wählen, Anzahl eintragen, **Kaufen für …**. Unter **Verkaufen** steht, was der Händler für deine Sachen zahlt; Angebrochenes und Unbekanntes nimmt er nicht. Kauf wird auf ganze Münzen aufgerundet, Verkauf abgerundet: Billiges lohnt sich im Bündel.
-- **Beute auf der Karte:** Truhe, Sack oder Besiegten anklicken, unter **Für** den eigenen Charakter oder **Gruppe** wählen, dann **Nehmen** oder **Alles nehmen**. Verschlossenes gibt erst die SL frei.
+- **Beute auf der Karte:** Truhe, Sack oder Besiegten anklicken, unter **Für** den eigenen Charakter oder **Gruppe** wählen, dann **Nehmen** oder **Alles nehmen**. Verschlossenes gibt die SL frei, oder du öffnest es mit deiner Figur daneben selbst: **Schloss knacken** oder **Aufbrechen**, wenn die Knöpfe erscheinen.
 - Ein- und Auszahlungen und Entnahmen stehen im Protokoll.
 
 ## Würfeln und Chat
@@ -164,13 +168,13 @@ Langformen gehen auch: `/roll`, `/gmroll`, `/whisper`, `/language`, `/help` (ode
 
 Obenan stehen die **Aufgaben**, die euch die SL freigegeben hat: offene zuerst, darunter erledigte und gescheiterte.
 
-Im Reiter **Tagebuch** schreibt ihr gemeinsam: Questlog, Hinweise, Namen. Jeder darf Einträge anlegen und ändern. Gespeichert wird automatisch beim Tippen. **Bearbeiten** öffnet einen Eintrag, die Knöpfe über dem Text machen Überschriften, Listen, Tabellen und Fettes, siehe [Texte formatieren](Spielleitung#texte-formatieren). `[[Name]]` verweist auf Handouts, Bögen, Einträge, Zauber und Gegenstände, `[[2W6+3]]` wird zum Würfelknopf.
+Im Reiter **Tagebuch** schreibt ihr gemeinsam: Questlog, Hinweise, Namen. Jeder darf Einträge anlegen und ändern. Gespeichert wird automatisch beim Tippen. **Bearbeiten** öffnet einen Eintrag, die Knöpfe über dem Text machen Überschriften, Listen, Tabellen und Fettes, siehe [Texte formatieren](Spielleitung#texte-formatieren). `[[Name]]` verweist auf Handouts, Bögen, Einträge, Aufgaben, Kartennotizen, Zauber, Gegenstände und die Regelhilfe, `[[2W6+3]]` wird zum Würfelknopf. Beides geht auch im Chat; wer das Ziel nicht sehen darf, liest dort nur den Text.
 
 Gewürfelt wird immer auf dem Server. Mit „Ich spiele als“ legst du fest, für welchen Charakter du sprichst, siehe [Sprecher-Auswahl](Charakterboegen#sprecher-auswahl).
 
 ## Suche
 
-**Strg+K** (Mac: Cmd+K) oder die Lupe oben rechts durchsucht Bögen, aufgedeckte Handouts und Kartennotizen, Tagebuch,
+**Strg+K** (Mac: Cmd+K) oder die Lupe oben rechts durchsucht Bögen, aufgedeckte Handouts und Kartennotizen, Aufgaben, Tagebuch,
 Gegenstände, Zauber und die Regelhilfe. **Enter** oder Antippen springt zum Treffer.
 
 ## Regelhilfe
