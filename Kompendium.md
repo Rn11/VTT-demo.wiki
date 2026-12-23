@@ -34,10 +34,10 @@ Spieler sehen den Monster-Bereich nicht; eigene Monster schickt der Server nie a
   - Mehrere gleiche Monster werden durchnummeriert („Goblin“, „Goblin 2“ …).
   - Gezogene Monster landen immer verdeckt; aufdecken wie jede Figur.
 
-### Kreaturen für Call of Cthulhu, Delta Green, Shadowdark
+### Kreaturen für Call of Cthulhu, Delta Green, Shadowdark, Mörk Borg
 
 - Werte im Format des Systems: CoC/Delta Green mit Eigenschaften, TP, Prozentwerten und Stabilitäts-/SAN-Verlust,
-  Shadowdark mit Stufe, RK, Attributen und Angriffsbonus.
+  Shadowdark mit Stufe, RK, Attributen und Angriffsbonus, Mörk Borg mit Moral und Rüstungsstufe.
 - **Würfelknöpfe:** Angriff als W100 (Prozentwert steht dabei) bzw. W20 + Bonus, dazu Schaden.
 - **Auf Karte setzen** legt einen Bogen mit der Vorlage des Systems an (z. B. „Call of Cthulhu“), Angriffe im Feld
   Ausrüstung und als Schnellwürfe.

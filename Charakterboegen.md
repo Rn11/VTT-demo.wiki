@@ -1,6 +1,6 @@
 # Charakterbögen
 
-Bögen sind Formulare zum Ausfüllen. Es gibt **keine Regelautomatik**: Werte werden nicht berechnet, nur gespeichert. Würfel-Knöpfe an passenden Feldern würfeln auf dem Server und tragen das Ergebnis ins Protokoll ein.
+Bögen sind Formulare zum Ausfüllen. Würfel-Knöpfe an passenden Feldern würfeln auf dem Server und tragen das Ergebnis ins Protokoll ein. Für die fünf Regelwerke rechnet der Spieltisch vieles selbst (Angriffe, Zauber, Zustände, Rast); eingetragene Werte lassen sich immer von Hand ändern. „Frei“ und eigene Vorlagen kommen ohne Regeln.
 
 Siehe auch: [Spielleitung](Spielleitung) · [Spieler](Spieler)
 

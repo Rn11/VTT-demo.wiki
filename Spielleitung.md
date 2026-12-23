@@ -18,6 +18,8 @@ Hinweis: Auf einem frisch ins Netz gestellten Server wird die erste Person, die 
 
 ## Abenteuer
 
+Unten auf der Übersicht steht die Versionsnummer; ein Klick darauf (oder am Tisch **Mehr → Was ist neu?**) zeigt die Änderungsliste.
+
 ![Abenteuer-Übersicht mit Einladungslink](https://raw.githubusercontent.com/wiki/Rn11/VTT-demo/bilder/abenteuer.webp)
 
 Die Übersicht „Deine Abenteuer“ listet alle Abenteuer.
@@ -373,7 +375,7 @@ Die Formen wirken in der Reihenfolge, in der du sie anwendest. Ein erneutes Klic
 - Die Karte unter dem Nebel ist für Spieler vollständig verdeckt (undurchsichtig).
 - Du siehst den Nebel nur halbtransparent und kannst darunter weiterarbeiten.
 - Figuren der Spielleitung und anderer Spieler unter dem Nebel schickt der Server nicht an Spieler. Eigene Figuren bleiben für den jeweiligen Spieler sichtbar.
-- Einschränkung: Das Kartenbild selbst wird nur überdeckt, nicht serverseitig beschnitten. Wer den Browser technisch genau untersucht, kann das Bild laden.
+- Auch das Kartenbild ist dicht: Der Server schwärzt verdeckte Bereiche, bevor er es an Spieler schickt.
 
 ## Licht, Dunkelheit und Wetter
 
