@@ -23,6 +23,12 @@ Zeigt der Link „Dieser Einladungslink ist ungültig oder wurde erneuert“, fr
 
 Solange die SL keine Szene freigegeben hat, steht auf der Karte „Der Spielleiter hat noch keine Szene freigegeben.“
 
+## X-Karte und Grenzen
+
+Geht dir etwas zu weit? Öffne **X-Karte und Grenzen** (Karte mit X in der Kopfzeile) und klicke **X-Karte zeigen**. Die SL sieht sofort, dass jemand sie gezeigt hat, aber nicht wer. Mit Häkchen hält das Spiel dabei an; die Mitspieler sehen dann nur eine gewöhnliche Pause. Ist die SL gerade nicht am Tisch, wartet die Karte auf sie; angehalten wird dann nicht, weil das die Karte verraten würde.
+
+Darunter stehen **Linien** (kommt nicht vor) und **Schleier** (passiert, wird aber nicht ausgespielt). Du kannst Einträge ergänzen: Alle sehen sie, niemand sieht, von wem sie kommen. Ändern und löschen kann nur die SL.
+
 ## Oberfläche
 
 ![Spieltisch aus Spielersicht](https://raw.githubusercontent.com/wiki/Rn11/VTT-demo/bilder/tisch-spieler.webp)
@@ -101,7 +107,7 @@ Blendet die SL die Spielzeit ein, steht in der Kopfleiste Tag und Uhrzeit der Sp
 ## Eigener Charakter
 
 1. Reiter **Charaktere** öffnen. Deine Charaktere stehen oben.
-2. **+ Neuer Charakter**: Name eintragen, **Bogen-Vorlage** wählen, **Anlegen**. Details in [Charakterbögen](Charakterboegen). Für D&D 5e führt **✨ Geführt erstellen** Schritt für Schritt zum fertigen Bogen ([Anleitung](Charakterboegen#geführt-erstellen-dd-5e)).
+2. **+ Neuer Charakter**: Name eintragen, **Bogen-Vorlage** wählen, **Anlegen**. Details in [Charakterbögen](Charakterboegen). Für D&D 5e, Shadowdark, Call of Cthulhu und Delta Green führt **✨ Geführt erstellen** Schritt für Schritt zum fertigen Bogen ([Anleitung](Charakterboegen#charakter-anlegen)).
 3. Den Charakter anklicken, um den Bogen zu öffnen und auszufüllen. Eingaben werden gespeichert, sobald du ein Feld verlässt.
 4. **Porträt hochladen** oben im Bogen: Bild wählen und zuschneiden, es erscheint auch auf deiner Figur ([Anleitung](Charakterboegen#eigenes-porträt)).
 
@@ -133,17 +139,26 @@ Im Reiter **Protokoll**:
 
 ### Chat-Befehle
 
-| Befehl             | Wirkung                                    |
-| ------------------ | ------------------------------------------ |
-| `/r 2W6+3 Angriff` | würfeln, Text dahinter ist die Bezeichnung |
-| `/gr W20`          | verdeckt würfeln (nur du und die SL)       |
-| `/w Name Text`     | an einen Spieler flüstern                  |
-| `/gm Text`         | an die SL flüstern                         |
-| `/pause`           | Spiel anhalten oder fortsetzen (nur SL)    |
-| `/?`               | alle Befehle anzeigen                      |
-| `//Text`           | Text mit Schrägstrich wörtlich senden      |
+| Befehl                  | Wirkung                                    |
+| ----------------------- | ------------------------------------------ |
+| `/r 2W6+3 Angriff`      | würfeln, Text dahinter ist die Bezeichnung |
+| `/gr W20`               | verdeckt würfeln (nur du und die SL)       |
+| `/w Name Text`          | an einen Spieler flüstern                  |
+| `/gm Text`              | an die SL flüstern                         |
+| `/sprache Elfisch Text` | in einer Sprache sprechen                  |
+| `/pause`                | Spiel anhalten oder fortsetzen (nur SL)    |
+| `/?`                    | alle Befehle anzeigen                      |
+| `//Text`                | Text mit Schrägstrich wörtlich senden      |
 
-Langformen gehen auch: `/roll`, `/gmroll`, `/whisper`, `/help` (oder `/hilfe`).
+Langformen gehen auch: `/roll`, `/gmroll`, `/whisper`, `/language`, `/help` (oder `/hilfe`).
+
+### Sprachen
+
+- Auf dem Bogen stehen im Feld **Sprachen** die Sprachen deines Charakters, durch Komma getrennt. Ältere Bögen mit einer Zeile „Sprachen: …“ gelten weiter.
+- Im Protokoll wählst du neben „Ich spiele als“ die **Sprache** oder schreibst `/sprache Elfisch Wer da?`. Namen aus mehreren Wörtern gehen in Anführungszeichen: `/sprache "Alte Zunge" Wer da?`.
+- Den Text bekommt nur, wer die Sprache in diesem Moment laut Bogen kann. Alle anderen sehen nur „spricht Elfisch“.
+- Du kannst nur Sprachen sprechen, die dein Charakter kann. Die SL spricht alle, liest alles mit und sieht, wer es verstanden hat.
+- Deutsche und englische Namen gelten gleich („Elfisch“ und „Elvish“).
 
 ## Tagebuch
 

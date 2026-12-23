@@ -20,7 +20,9 @@ Fehler gehen als `{ type: 'error', message }` nur an den Absender zurück.
 | `remove { kind, id }`                                                  | entfernt die Entität (auch wenn sie nur für diesen Empfänger unsichtbar wurde)                 | Löschen oder Unsichtbar-Werden                          |
 | `message { item }`                                                     | hängt einen Protokolleintrag an (max. 500 im Speicher)                                         | Chat, Wurf, Systemmeldung                               |
 | `audio { state, serverTime }`                                          | setzt den Audio-Zustand (Spieler: ihrer Szene; SL zusätzlich `scenes`) und die Zeit-Abweichung | jede Audio-Änderung                                     |
-| `sfx { assetId, volume }`                                              | löst ein einmaliges Geräusch aus                                                               | `sfx.play`                                              |
+| `sfx { id, assetId, volume }`                                          | löst ein einmaliges Geräusch aus                                                               | `sfx.play`                                              |
+| `sfx.stop { id }`                                                      | bricht ein Geräusch ab (`null` = alle)                                                         | nur an Empfänger, die es bekamen                        |
+| `loops { state }`                                                      | ersetzt die laufenden Schleifen                                                                | `sfx.loop`, Klangbrett geändert, Gruppe aufgeteilt      |
 | `ping { from, sceneId, x, y, focus }`                                  | pulsierendes Signal; `focus` zentriert die Ansicht                                             | `map.ping`                                              |
 | `ruler { from, sceneId, line }`                                        | geteiltes Lineal setzen/entfernen (`line: null`)                                               | `map.ruler`                                             |
 | `pointer { from, sceneId, at }`                                        | Zeigestock setzen/wegnehmen (`at: null`); ohne neue Meldung nach 3 s weg                       | `map.pointer`                                           |
@@ -126,8 +128,13 @@ Spieler, die eine SL-Nachricht senden, bekommen „Dafür fehlt dir die Berechti
 | `plan.clearDone`                           | C→S      | SL      | erledigte Schritte entfernen                                                                                                                             |
 | `plan.run`                                 | C→S      | SL      | Schritt starten (löst die gewöhnliche Aktion aus) und abhaken; schon erledigt: nichts, außer mit `again`; ein Fehler lässt ihn offen                     |
 | `quest.add` / `.set` / `.remove`           | C→S      | SL      | Aufgabe (`title`, `text`, `status` = `open`/`done`/`failed`, `shown`)                                                                                    |
+| `safety.card`                              | C→S      | Spieler | X-Karte zeigen (`pause` = Spiel dabei anhalten); Antwort `safety.sent`                                                                                   |
+| `safety.add`                               | C→S      | alle    | Linie oder Schleier ergänzen (`kind` = `line`/`veil`, `text`), ohne Verfasser                                                                            |
+| `safety.set` / `.remove` / `.clear`        | C→S      | SL      | Eintrag ändern, löschen; X-Karte wegräumen                                                                                                               |
 | `plan`                                     | S→C      | –       | Ablaufplan, nur an die SL                                                                                                                                |
 | `quests`                                   | S→C      | –       | alle Aufgaben (SL) bzw. nur freigegebene (Spieler, nur bei Änderung)                                                                                     |
+| `boundaries`                               | S→C      | –       | alle Linien und Schleier                                                                                                                                 |
+| `safety.card`                              | S→C      | –       | offene X-Karte (`at`, `pause`) oder `null`, nur an die SL, auch in ihrer Spieleransicht                                                                  |
 | `schedule.set`                             | C→S      | SL      | Nächste Sitzung setzen/ändern; neuer Beginn setzt Antworten zurück; `repeat` = Serie, `once` = nur diesen Termin verschieben                             |
 | `schedule.clear`                           | C→S      | SL      | Termin streichen                                                                                                                                         |
 | `schedule.answer`                          | C→S      | Spieler | Eigene Antwort (`yes`/`maybe`/`no`), `at` = gesehener Termin                                                                                             |
@@ -166,17 +173,19 @@ Spieler, die eine SL-Nachricht senden, bekommen „Dafür fehlt dir die Berechti
 
 ### Musik und Geräusche (nur SL)
 
-| Nachricht                                     | Richtung | Rechte | Wirkung                                                         |
-| --------------------------------------------- | -------- | ------ | --------------------------------------------------------------- |
-| `audio.play`                                  | C→S      | SL     | Einzeltitel auf Kanal `music` oder `ambience`                   |
-| `audio.playlist`                              | C→S      | SL     | Playlist (max. 100 Titel)                                       |
-| `audio.next`                                  | C→S      | SL     | nächster Titel; `from` verhindert doppeltes Weiterschalten      |
-| `audio.pause` / `audio.resume` / `audio.stop` | C→S      | SL     | Kanal steuern                                                   |
-| `audio.loop`                                  | C→S      | SL     | Wiederholen an/aus                                              |
-| `audio.volume`                                | C→S      | SL     | Lautstärke 0–1                                                  |
-| `audio.follow`                                | C→S      | SL     | Spur einer Teilgruppe (`sceneId`) folgt wieder der Gruppe       |
-| `soundboard.set`                              | C→S      | SL     | ganzes Klangbrett speichern (max. 40 Kacheln, Tasten eindeutig) |
-| `sfx.play`                                    | C→S      | SL     | einmaliges Geräusch; mit `sceneId` nur an Spieler dort          |
+| Nachricht                                     | Richtung | Rechte | Wirkung                                                          |
+| --------------------------------------------- | -------- | ------ | ---------------------------------------------------------------- |
+| `audio.play`                                  | C→S      | SL     | Einzeltitel auf Kanal `music` oder `ambience`                    |
+| `audio.playlist`                              | C→S      | SL     | Playlist (max. 100 Titel)                                        |
+| `audio.next`                                  | C→S      | SL     | nächster Titel; `from` verhindert doppeltes Weiterschalten       |
+| `audio.pause` / `audio.resume` / `audio.stop` | C→S      | SL     | Kanal steuern                                                    |
+| `audio.loop`                                  | C→S      | SL     | Wiederholen an/aus                                               |
+| `audio.volume`                                | C→S      | SL     | Lautstärke 0–1                                                   |
+| `audio.follow`                                | C→S      | SL     | Spur einer Teilgruppe (`sceneId`) folgt wieder der Gruppe        |
+| `soundboard.set`                              | C→S      | SL     | ganzes Klangbrett speichern (max. 40 Kacheln, Tasten eindeutig)  |
+| `sfx.play`                                    | C→S      | SL     | einmaliges Geräusch; mit `sceneId` nur an Spieler dort           |
+| `sfx.loop`                                    | C→S      | SL     | Schleife einer Kachel an/aus; mit `sceneId` für diese Teilgruppe |
+| `sfx.stop`                                    | C→S      | SL     | Geräusch abbrechen; `id: null` = alle samt Schleifen             |
 
 ### Kampf (`packages/shared/src/combat.ts`, Logik `apps/server/src/combat.ts`)
 

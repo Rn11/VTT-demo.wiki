@@ -249,6 +249,12 @@ mehr bewegen, keine Flughöhe ändern, keine Türen öffnen und niemanden wegsto
 und Kampfreihenfolge gehen weiter, du selbst darfst alles. **Weiterspielen** oder noch einmal `/pause` hebt es auf. Die
 Pause bleibt auch nach Neuladen oder Serverneustart bestehen.
 
+### X-Karte, Linien und Schleier
+
+Zeigt jemand die **X-Karte**, erscheint oben eine rote Leiste, auch in der Spieleransicht, mit Ton. Wer es war, erfährst du nicht, auch nicht aus dem Serverprotokoll. Überspring die Stelle oder lenke um, ohne nachzufragen, dann **Erledigt**. Hat die Person das Spiel anhalten lassen, setzt du es mit **Weiterspielen** fort. Warst du nicht am Tisch, siehst du die Leiste beim Zurückkommen.
+
+Im Reiter **Spieler** steht die Liste **Linien und Schleier**. Alle dürfen ohne Namen ergänzen, nur du änderst und löschst. Sie kommt mit in den Export (vor dem Weitergeben prüfen); eine Kopie des Abenteuers beginnt leer.
+
 ### Mehrere Figuren wählen, ziehen, kopieren
 
 - **Rahmen ziehen:** Werkzeug **Figuren auswählen (Rahmen)** in der Kartenleiste oder ohne Werkzeug **Umschalt+Ziehen** auf freier Fläche. Gewählt wird, wessen Mitte im Rahmen liegt; gesperrte Figuren nicht. Mit Umschalt kommen Figuren zur Auswahl dazu.
@@ -316,6 +322,8 @@ Erst wenn der Nebel an ist, erscheinen die Knöpfe:
 | Zudecken ⬠      | Polygon zudecken                                  |
 | Aufdecken 🖌     | Mit dem Pinsel aufdecken                          |
 | Zudecken 🖌      | Mit dem Pinsel zudecken                           |
+| Aufdecken ⬡     | Einzelne Rasterfelder aufdecken                   |
+| Zudecken ⬡      | Einzelne Rasterfelder zudecken                    |
 | Alles aufdecken | Gesamten Nebel entfernen                          |
 | Alles zudecken  | Alles wieder zudecken                             |
 
@@ -428,7 +436,7 @@ Geschlossene Türen halten Licht und Sicht auf wie Wände, offene nicht. Spieler
 
 Mit einem SG können Spieler es selbst versuchen; ein leeres Feld heißt: nur du.
 
-- **Schloss knacken** (Geschicklichkeit; bei D&D 5e mit Übungsbonus, wenn „Diebeswerkzeug“ unter „Übungen & Sprachen“ steht) und **Aufbrechen** (Stärke): Die Knöpfe bekommen Spieler, sobald jemand an der Tür gerüttelt hat. Aufgebrochenes bleibt offen, bis du es schließt.
+- **Schloss knacken** (Geschicklichkeit; bei D&D 5e mit Übungsbonus, wenn „Diebeswerkzeug“ unter „Übungen“ steht) und **Aufbrechen** (Stärke): Die Knöpfe bekommen Spieler, sobald jemand an der Tür gerüttelt hat. Aufgebrochenes bleibt offen, bis du es schließt.
 - **Finden durch Suchen**: Spieler suchen über ihre Figur im Umkreis von 3 Feldern, nicht durch andere Wände.
 - **Fenster**: „Spieler können es öffnen“ oder **Einschlagen** mit SG.
 
@@ -526,6 +534,25 @@ Uhr anklicken, dann **📅 Kalender**. Statt Tage zu zählen, zeigt die Spielzei
 - Stellst du die Zeit vor, meldet der Chat die erreichten Einträge. Verdeckte liest nur die SL.
 - Einträge hängen am Spieltag. Änderst du Monate oder Startdatum, bleiben sie dort und bekommen ein neues Datum.
 - Export, Import und Kopie nehmen Kalender und Einträge mit.
+
+### Reisen auf der Überlandkarte
+
+Für Landkarten mit Hex- oder Quadratraster. Das Kartenwerkzeug **Reisen** (nur für dich) zeigt Gelände und Weg.
+
+1. **Maßstab:** Misst die Szene noch in Metern, stellt ein Knopf sie auf 10 km je Feld. Andere Werte setzt du im Reiter **Szene**.
+2. **Gelände malen:** Gelände wählen, dann Felder anklicken oder überstreichen. Alles Unbemalte hat das **übliche Gelände**.
+3. **Ziel wählen:** Feld anklicken. Du siehst Strecke und Dauer. Es reisen die ausgewählten Figuren, sonst alle sichtbaren Figuren der Spieler.
+4. **Losziehen:** Die Figuren ziehen geradeaus ins Zielfeld, die [Uhr](#spielzeit) geht vor. Mit Nebel deckt die Reise die Felder am Weg auf, so weit wie unter **Sicht in Feldern** eingestellt.
+
+| Tempo   | Straße, Ebene, Wasser | Wald, Hügel, Gebirge, Sumpf, Wüste |
+| ------- | --------------------- | ---------------------------------- |
+| langsam | 3 km/h                | 1,5 km/h                           |
+| normal  | 4,5 km/h              | 2,25 km/h                          |
+| schnell | 6 km/h                | 3 km/h                             |
+
+**Begegnungen:** Wähle je Gelände eine [Zufallstabelle](Zufallstabellen). Für jedes betretene Feld wird mit der eingestellten Chance gewürfelt. Kommt etwas dazwischen, hält die Gruppe in diesem Feld an und du siehst das Ergebnis zum Übernehmen. Spieler erfahren vom Gelände, von den Tabellen und vom Wurf nichts.
+
+Rasten zählt die Reise nicht mit. Während eines Kampfes wird nicht gereist. **Rückgängig** holt Figuren und Nebel zurück, die Uhr stellst du selbst zurück.
 
 ## Uhren und Kartenstapel
 
