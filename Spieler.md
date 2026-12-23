@@ -62,7 +62,7 @@ Siehst du keine eigene Figur, bitte die SL, dir eine zuzuweisen.
 
 Fliegt oder klettert deine Figur, klicke sie an und stelle unten rechts die **Höhe** ein. Im Kampf kostet das Bewegung. Läufst du auf eine Treppe, wechselt deine Ansicht mit auf das andere Stockwerk; manche Treppen nehmen die ganze Gruppe mit. Bleibst du über einem offenen Loch stehen, ohne zu fliegen, stürzt deine Figur hinab. Über niedrige Mauern kommst und siehst du nur, wenn du hoch genug bist. Durch Öffnungen im Boden siehst du, was darunter beleuchtet ist.
 
-**Reiten und Tragen:** Steht deine Figur neben einem freigegebenen Reittier, Boot oder Mitspieler, rechts anklicken (Touch: lange drücken) und **Aufsteigen**. Danach ziehst du das Reittier, deine Figur kommt mit. **Absteigen** steht im selben Menü und unten rechts bei der gewählten Figur. Bewusstlose Mitspieler kannst du **aufheben und tragen**.
+**Reiten und Tragen:** Steht deine Figur neben einem freigegebenen Reittier, Boot oder Mitspieler, rechts anklicken (Touch: lange drücken) und **Aufsteigen**. Danach ziehst du das Reittier, deine Figur kommt mit. **Absteigen** steht im selben Menü und unten rechts bei der gewählten Figur; in der Luft heißt das Sturz. Bewusstlose Mitspieler kannst du **aufheben und tragen**.
 
 Mehrere eigene Figuren (z. B. mit Begleiter): **Umschalt+Ziehen** auf freier Fläche zieht einen Rahmen, dann eine davon ziehen; alle bewegen sich gemeinsam.
 
@@ -113,7 +113,7 @@ Blendet die SL die Spielzeit ein, steht in der Kopfleiste Tag und Uhrzeit der Sp
 ## Eigener Charakter
 
 1. Reiter **Charaktere** öffnen. Deine Charaktere stehen oben.
-2. **+ Neuer Charakter**: Name eintragen, **Bogen-Vorlage** wählen, **Anlegen**. Details in [Charakterbögen](Charakterboegen). Für D&D 5e, Shadowdark, Call of Cthulhu und Delta Green führt **✨ Geführt erstellen** Schritt für Schritt zum fertigen Bogen ([Anleitung](Charakterboegen#charakter-anlegen)).
+2. **+ Neuer Charakter**: Name eintragen, **Bogen-Vorlage** wählen, **Anlegen**. Details in [Charakterbögen](Charakterboegen). Für D&D 5e, Shadowdark, Mörk Borg, Call of Cthulhu und Delta Green führt **✨ Geführt erstellen** Schritt für Schritt zum fertigen Bogen ([Anleitung](Charakterboegen#charakter-anlegen)).
 3. Den Charakter anklicken, um den Bogen zu öffnen und auszufüllen. Eingaben werden gespeichert, sobald du ein Feld verlässt.
 4. **Porträt hochladen** oben im Bogen: Bild wählen und zuschneiden, es erscheint auch auf deiner Figur ([Anleitung](Charakterboegen#eigenes-porträt)).
 

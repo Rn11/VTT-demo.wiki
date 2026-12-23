@@ -26,6 +26,8 @@ Die Übersicht „Deine Abenteuer“ listet alle Abenteuer.
 2. Optional den Haken bei „Mit Beispielkarte und -figuren zum Ausprobieren“ lassen (siehe [Beispielabenteuer](#beispielabenteuer)).
 3. **Anlegen** klicken.
 
+Für den ersten Abend gibt es ein fertiges Abenteuer: **Einstiegsabenteuer laden** (siehe [Einstiegsabenteuer](#einstiegsabenteuer)).
+
 Pro Abenteuer gibt es: **Öffnen**, **Exportieren**, **Umbenennen**, **Löschen** sowie den Einladungslink (siehe [Spielerverwaltung](#spielerverwaltung)).
 
 ## Der Spieltisch im Überblick
@@ -239,7 +241,9 @@ Eine Figur kann auf einer anderen sitzen und zieht dann mit: Reiter, Bootsfahrt,
 2. **Absteigen** im selben Menü setzt sie daneben ab; an der tragenden Figur steigen alle ab. Herunterziehen geht auch, Verschieben auf dem Boot bleibt an Bord.
 
 - Spieler steigen auf Figuren der Gruppe und auf deine, wenn du bei der Figur **Reittier/Fahrzeug** anhakst. Wer darauf sitzt, darf sie ziehen. Bewusstlose Mitspieler können sie **aufheben und tragen**.
-- Im Kampf zählt die Bewegungsrate der tragenden Figur, getrennt von der eigenen (🐎 neben 👣). Auf- und Absteigen kostet im eigenen Zug die halbe eigene Rate. Wer jemanden trägt, der nicht kleiner ist, kommt halb so schnell voran.
+- Im Kampf zählt die Bewegungsrate der tragenden Figur, getrennt von der eigenen (🐎 neben 👣). Auf- und Absteigen kostet im eigenen Zug die halbe eigene Rate. Wer jemanden trägt, der nicht kleiner ist, kommt halb so schnell voran. Spieler sehen die Restbewegung ihres Reittiers, auch wenn es dir gehört.
+- Hält ein Reiter jemanden gepackt, zieht und steigt der Gepackte mit; das Reittier ist dabei so gebremst wie jeder Packende.
+- Absteigen in der Luft heißt Sturz, siehe [Absturz](Kampf#absturz).
 - Treppen, Höhe und Stürze gelten für alle an Bord. Fallen am Boden treffen nur die tragende Figur, Zauberflächen alle.
 - Wer in der Luft absteigt und nicht selbst fliegt, landet ohne Schaden am Boden.
 
@@ -934,6 +938,20 @@ Mit dem Haken „Mit Beispielkarte und -figuren zum Ausprobieren“ beim Anlegen
 - Notiz **Was hier passiert** mit Hinweisen für dich.
 
 Probe zu zweit: Einladungslink in einem privaten Fenster öffnen und prüfen, dass der Spieler das Ungeheuer und die Notiz nicht sieht.
+
+## Einstiegsabenteuer
+
+**Einstiegsabenteuer laden** auf der Übersicht legt „Das stille Mühlrad“ an: ein selbst geschriebener Kurzabend für vier Helden der Stufe 1 (D&D 5e). Text und Bögen kommen in der Sprache, die gerade in der Oberfläche eingestellt ist (Deutsch oder Englisch). Das Laden dauert ein paar Sekunden, weil der Server die Karten zeichnet.
+
+Enthalten sind drei Szenen (Gasthaus, Mühle, Schrein) mit Wänden, Türen, Licht und Übergängen, Begegnungen, Truhen und eine Falle, Handouts, Notizen, eine Gerüchtetabelle, eine Fortschrittsuhr, ein Ablaufplan und vier fertige Helden mit Bogen und Figur.
+
+1. Einladungslink an die Runde schicken.
+2. Im Reiter **Charaktere** jeden Helden öffnen und unter **Gehört zu** den Spieler wählen. Seine Figuren auf den Karten gehören ihm damit auch.
+3. Im Reiter **Notizen** den **Ablaufplan** von oben nach unten abarbeiten: Er zeigt Szenen, gibt Handouts frei und beginnt Kämpfe.
+
+Jedes Laden legt ein neues Abenteuer an, das du frei ändern kannst.
+
+Figuren folgen dem Bogen in jedem Abenteuer: Wechselt unter **Gehört zu** der Spieler, wechseln die verknüpften Figuren mit. Hast du eine Figur ausdrücklich jemand anderem gegeben, bleibt sie dort.
 
 ---
 
