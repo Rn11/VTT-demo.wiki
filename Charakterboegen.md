@@ -154,7 +154,7 @@ Kleriker, Druiden, Paladine (ab Stufe 2) und Magier haben im Bogen den Kasten **
 
 - **Ermittler**: Beruf, Alter, Wohnort
 - **Eigenschaften** 🎲: Stärke (ST), Konstitution (KO), Größe (GR), Geschicklichkeit (GE), Erscheinung (ER), Intelligenz (IN), Mana (MA), Bildung (BI)
-- **Zustand**: Trefferpunkte, Magiepunkte, Stabilität 🎲, Glück 🎲, Bewegungsweite
+- **Zustand**: Trefferpunkte (mit Maximum), Panzerung, Schwere Wunde, Im Sterben, Magiepunkte, Stabilität 🎲, Glück 🎲, Bewegungsweite
 - **Fertigkeiten** 🎲: Verborgenes erkennen, Horchen, Bibliotheksnutzung, Psychologie, Überreden, Verbergen, Erste Hilfe, Okkultismus, Ausweichen, Nahkampf (Handgemenge), Schusswaffen (Faustfeuerwaffe), dazu „Weitere Fertigkeiten“ als Freitext
 - **Hintergrund**: Hintergrundgeschichte, Ausrüstung & Besitz
 
@@ -162,9 +162,19 @@ Kleriker, Druiden, Paladine (ab Stufe 2) und Magier haben im Bogen den Kasten **
 
 - **Agent**: Beruf, Arbeitgeber, Alter
 - **Werte** 🎲: Stärke, Konstitution, Geschicklichkeit, Intelligenz, Willenskraft, Charisma (`W100` gegen Wert × 5, Zielwert steht neben dem Feld)
-- **Abgeleitete Werte**: Trefferpunkte, Willenskraftpunkte, Geistige Gesundheit 🎲, Bruchpunkt
+- **Abgeleitete Werte**: Trefferpunkte (mit Maximum), Panzerung, Willenskraftpunkte, Geistige Gesundheit 🎲, Bruchpunkt
 - **Fertigkeiten** 🎲: Wachsamkeit, Durchsuchen, Heimlichkeit, Überzeugen, Erste Hilfe, Schusswaffen, Nahkampfwaffen, Ausweichen, Okkultismus, Bürokratie, dazu „Weitere Fertigkeiten“
 - **Bindungen**: Bindungen, Motivationen & Störungen, Ausrüstung
+
+### Waffen (Call of Cthulhu, Delta Green)
+
+Unter jedem Gegenstand im Inventar wählt man die **Fertigkeit**, mit der er angreift, oder „Keine Waffe“. Steht sie schon in der Notiz („Faustfeuerwaffe, 15 m“), erkennt der Tisch sie selbst, samt Reichweite (`15 m` oder `10/20/50 m`). Dazu:
+
+- **Schadensbonus:** aus Stärke (und Größe) zum Wurf addieren.
+- **Durchbohrt** (Cthulhu): Stich- oder Schusswaffe, siehe Extremerfolg.
+- **Tödlichkeit %** (Delta Green): Wert über 0 ersetzt den Schadenswurf.
+
+**Angriff 🎯** greift das gewählte Ziel an, siehe [Kampf](Kampf#angriffe-in-call-of-cthulhu-und-delta-green).
 
 ### Shadowdark
 
@@ -179,6 +189,20 @@ Kleriker, Druiden, Paladine (ab Stufe 2) und Magier haben im Bogen den Kasten **
 - **Fähigkeiten** 🎲: Stärke, Gewandtheit, Präsenz, Zähigkeit (je `W20` + Wert)
 - **Zustand**: TP maximal, TP aktuell, Omen, Silber
 - **Ausrüstung**: Waffe, Rüstung, Ausrüstung, Schriftrollen & Kräfte
+
+### Eigene Vorlagen
+
+Für jedes andere Regelwerk baut die Spielleitung selbst einen Bogen: **+ Neuer Charakter** → **Eigene Vorlagen …** → **Neue Vorlage**. Danach steht er allen in der Liste **Bogen-Vorlage** zur Wahl.
+
+- Ein Bogen besteht aus **Abschnitten** mit **Feldern**. Feldarten: Text, langer Text, Zahl, Balken (aktueller Wert und Maximum mit −/+) und Haken.
+- **Wurf** (nur Zahl): `@` steht für den Wert des Feldes, z. B. `W20+@` oder `@W6`. Leer heißt kein Würfel-Knopf.
+- **Wertung**: Ergebnis zählt, `@` als Modifikator (⌊(Wert − 10) / 2⌋) oder Erfolg bei höchstens dem Wert.
+- **Verknüpft mit**: Lebenspunkte, Maximum, temporäre LP und Rüstungsklasse gelten auch für Figur und Kampf, Initiative würfelt mit dem Feld. Jede Verknüpfung gibt es einmal; ein LP-Balken enthält das Maximum schon.
+- [Proben anfordern](Wuerfeln#proben-anfordern-spielleitung), Makroleiste, Suche und Druck kennen die Felder.
+- **Vorlage bearbeiten** steht auch oben im Bogen. Bestehende Bögen ziehen sofort nach. Gehen dabei Werte verloren (Feld gelöscht, unpassende Feldart), fragt der Editor vorher.
+- Löschen geht erst, wenn kein Bogen und kein Baustein die Vorlage mehr benutzt.
+- Spieler sehen den Aufbau aller Vorlagen, also keine Geheimnisse in Feldnamen schreiben. Werte stehen nur in den Bögen.
+- Höchstens 20 Vorlagen je Abenteuer mit je 100 Feldern. Export, Kopie und Charakterdatei nehmen sie mit.
 
 ## Felder ausfüllen
 

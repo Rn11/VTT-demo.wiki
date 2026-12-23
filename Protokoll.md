@@ -59,12 +59,13 @@ Spieler, die eine SL-Nachricht senden, bekommen „Dafür fehlt dir die Berechti
 
 ### Spielfiguren
 
-| Nachricht      | Richtung | Rechte | Wirkung                                                                                                           |
-| -------------- | -------- | ------ | ----------------------------------------------------------------------------------------------------------------- |
-| `token.create` | C→S      | SL     | neue Figur (Szene, Bild, Farbe, Position, Größe, `hidden`, Besitzer, `stance`)                                    |
-| `token.update` | C→S      | SL     | Name, Bild, Farbe, Größe, `hidden`, `ownerPlayerId`, `stance`, `hp`, `hpMax`, `hpVisible`, `conditions`, `locked` |
-| `token.move`   | C→S      | SL+S   | Spieler nur eigene, nicht versteckte, nicht gesperrte Figur in der aktiven Szene; sonst `deny`                    |
-| `token.delete` | C→S      | SL     | löscht die Figur                                                                                                  |
+| Nachricht          | Richtung | Rechte | Wirkung                                                                                                           |
+| ------------------ | -------- | ------ | ----------------------------------------------------------------------------------------------------------------- |
+| `token.create`     | C→S      | SL     | neue Figur (Szene, Bild, Farbe, Position, Größe, `hidden`, Besitzer, `stance`)                                    |
+| `token.update`     | C→S      | SL     | Name, Bild, Farbe, Größe, `hidden`, `ownerPlayerId`, `stance`, `hp`, `hpMax`, `hpVisible`, `conditions`, `locked` |
+| `token.move`       | C→S      | SL+S   | Spieler nur eigene, nicht versteckte, nicht gesperrte Figur in der aktiven Szene; sonst `deny`                    |
+| `token.delete`     | C→S      | SL     | löscht die Figur                                                                                                  |
+| `token.deleteMany` | C→S      | SL     | löscht Figuren einer Szene gemeinsam (`ids`), ein Rückgängig-Schritt                                              |
 
 ### Zeichnen, Signal, geteiltes Lineal
 
@@ -162,14 +163,16 @@ Spieler, die eine SL-Nachricht senden, bekommen „Dafür fehlt dir die Berechti
 
 ### Protokoll und Würfel
 
-| Nachricht         | Richtung | Rechte | Wirkung                                                                                                                                                                                                                 |
-| ----------------- | -------- | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `chat.send`       | C→S      | SL+S   | Chatnachricht; `as` = Charakter als Sprecher, Spieler nur eigene (`speakerName`)                                                                                                                                        |
-| `dice.roll`       | C→S      | SL+S   | Server würfelt `expression`; `hidden` (nur Werfer + SL sehen es), `as`, `label`, `target` (Prozentwurf ≤ Ziel); mit `as` + `field` eines Prozentfelds rechnet der Server Ausdruck und Ziel, `tens` = Bonus-/Strafwürfel |
-| `percent.push`    | C→S      | SL+S   | Misslungenen Prozentwurf `messageId` von `characterId` (Spieler nur eigene) einmal neu würfeln (CoC, Logik `apps/server/src/percent.ts`)                                                                                |
-| `percent.luck`    | C→S      | SL+S   | Glück ausgeben, bis der Wurf `level` erreicht (`regular`, `hard`, `extreme`)                                                                                                                                            |
-| `percent.improve` | C→S      | SL     | Steigerungsphase für alle Spielercharaktere (CoC, Delta Green)                                                                                                                                                          |
-| `luck.spend`      | C→S      | SL+S   | Inspiration bzw. Glücksmarke von `characterId` (Spieler nur eigene) am Wurf `messageId` einsetzen; Angebot steht in `Message.reroll` (Logik `apps/server/src/reroll.ts`)                                                |
+| Nachricht         | Richtung | Rechte | Wirkung                                                                                                                                                                                                                            |
+| ----------------- | -------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `chat.send`       | C→S      | SL+S   | Chatnachricht; `as` = Charakter als Sprecher, Spieler nur eigene (`speakerName`)                                                                                                                                                   |
+| `dice.roll`       | C→S      | SL+S   | Server würfelt `expression`; `hidden` (nur Werfer + SL sehen es), `as`, `label`, `target` (Prozentwurf ≤ Ziel); mit `as` + `field` eines Prozentfelds rechnet der Server Ausdruck und Ziel, `tens` = Bonus-/Strafwürfel            |
+| `percent.push`    | C→S      | SL+S   | Misslungenen Prozentwurf `messageId` von `characterId` (Spieler nur eigene) einmal neu würfeln (CoC, Logik `apps/server/src/percent.ts`)                                                                                           |
+| `percent.luck`    | C→S      | SL+S   | Glück ausgeben, bis der Wurf `level` erreicht (`regular`, `hard`, `extreme`)                                                                                                                                                       |
+| `percent.attack`  | C→S      | SL+S   | Prozentangriff `label` des Bogens `as` (Spieler nur eigene) auf `targetId`; `tens` = Umstände, `cover`, `hidden`. Nahkampf wartet auf die Verteidigung, Fernkampf wird sofort gewürfelt (Logik `apps/server/src/percentCombat.ts`) |
+| `percent.defend`  | C→S      | SL+S   | Verteidigung gegen die Ansage `messageId`: `choice` = `dodge`, `fight` (mit `label`) oder `none`; nur Besitzer des Ziels und SL                                                                                                    |
+| `percent.improve` | C→S      | SL     | Steigerungsphase für alle Spielercharaktere (CoC, Delta Green)                                                                                                                                                                     |
+| `luck.spend`      | C→S      | SL+S   | Inspiration bzw. Glücksmarke von `characterId` (Spieler nur eigene) am Wurf `messageId` einsetzen; Angebot steht in `Message.reroll` (Logik `apps/server/src/reroll.ts`)                                                           |
 
 ### Musik und Geräusche (nur SL)
 
